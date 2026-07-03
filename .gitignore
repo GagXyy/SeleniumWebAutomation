@@ -1,0 +1,13 @@
+# Eclipse
+.classpath
+.project
+.settings/
+
+# TestNG
+test-output/
+
+# Logs
+*.log
+
+# Target folder
+target/
