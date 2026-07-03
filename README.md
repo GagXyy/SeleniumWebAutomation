@@ -64,7 +64,8 @@ The framework follows the Page Object Model (POM) design pattern.
 ## How to Execute
 
 ### Using Eclipse
-
+* Right click on the LoginTest class
+* Select Run as TestNG Test
 * Right-click `testng.xml`
 * Select **Run As → TestNG Suite**
 
